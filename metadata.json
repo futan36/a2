@@ -1,0 +1,6 @@
+{
+  "name": "ChiaCầu — Chia tiền cầu lông",
+  "description": "Công cụ tính và chia đều tiền sân, tiền cầu lông theo số người chơi nhanh chóng, rõ ràng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChiaCầu — Chia tiền cầu lông</title>
+    <meta
+      name="description"
+      content="Công cụ tính và chia đều tiền sân, tiền cầu lông theo số người chơi nhanh chóng, rõ ràng."
+    />
+    <meta property="og:title" content="ChiaCầu — Chia tiền cầu lông" />
+    <meta
+      property="og:description"
+      content="Công cụ tính và chia đều tiền sân, tiền cầu lông theo số người chơi nhanh chóng, rõ ràng."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var t = localStorage.getItem('chiacau_theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#F6F8F7] text-[#111D18] antialiased selection:bg-[#146C43]/15 selection:text-[#0B462B] dark:bg-[#0C1411] dark:text-[#EFF5F2] dark:selection:bg-[#22A06B]/25 dark:selection:text-[#D5F5E3]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
